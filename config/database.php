@@ -4,10 +4,10 @@
  * Modifiez les constantes ci-dessous selon votre environnement XAMPP
  */
 
-define('DB_HOST',    '');
-define('DB_PORT',    '');
-define('DB_NAME',    '');
-define('DB_USER',    '');
+define('DB_HOST',    'localhost');
+define('DB_PORT',    '3306');
+define('DB_NAME',    'ecommerce_pro');
+define('DB_USER',    'root');
 define('DB_PASS',    '');           // XAMPP : mot de passe vide par défaut
 define('DB_CHARSET', 'utf8mb4');
 
